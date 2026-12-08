@@ -16,4 +16,5 @@ C# (niveau débutant) — utile pour Unity et le développement .NET. De temps e
 
 | Jour | Exercice | Statut |
 |------|----------|--------|
-| 001 | Mon premier programme : présentation | À faire |
+| 001 | Mon premier programme : présentation | Fait |
+| 002 | Majeur ou mineur ? (conditions if/else) | À faire |
