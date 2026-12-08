@@ -10,10 +10,10 @@ Un petit exercice de code par jour, avec du vrai contenu derrière chaque commit
 
 ## Langage
 
-C++ — utile pour Unreal Engine et le développement de jeux.
+C# (niveau débutant) — utile pour Unity et le développement .NET. De temps en temps, un petit exercice HTML/CSS.
 
 ## Progression
 
 | Jour | Exercice | Statut |
 |------|----------|--------|
-| 001 | Vec3 : une petite classe vecteur 3D | À faire |
+| 001 | Mon premier programme : présentation | À faire |
