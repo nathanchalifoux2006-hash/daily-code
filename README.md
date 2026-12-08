@@ -18,3 +18,4 @@ C# (niveau débutant) — utile pour Unity et le développement .NET. De temps e
 |------|----------|--------|
 | 001 | Mon premier programme : présentation | Fait |
 | 002 | Majeur ou mineur ? (conditions if/else) | À faire |
+| 003 | Devine le nombre (boucles) | À faire |
