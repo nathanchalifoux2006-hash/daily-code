@@ -1,27 +1,24 @@
-# Jour 001 — Vec3 : une petite classe vecteur 3D
+# Jour 001 — Mon premier programme : présentation
 
 ## Énoncé
 
-Crée un fichier `solution.cpp` qui définit une structure `Vec3` (x, y, z en `double`) avec :
+Crée un fichier `solution.cs` (application console) qui fait ceci, dans l'ordre :
 
-1. Un constructeur `Vec3(double x, double y, double z)`.
-2. L'addition de deux vecteurs : `operator+`.
-3. La soustraction : `operator-`.
-4. Le produit scalaire : une méthode `dot(const Vec3& other)`.
-5. La longueur : une méthode `length()`.
-6. Le vecteur normalisé : une méthode `normalized()` (le vecteur divisé par sa longueur).
+1. Demande ton prénom avec `Console.ReadLine()` et le garde dans une variable.
+2. Demande ton âge, le lit avec `Console.ReadLine()` et le convertit en nombre avec `int.Parse()`.
+3. Affiche : `Salut {prénom}, tu as {âge} ans.`
+4. Calcule ton année de naissance (2026 moins ton âge) et affiche : `Tu es né(e) en {année}.`
 
-Puis, dans `main()`, teste avec deux vecteurs de ton choix :
-- affiche leur somme,
-- affiche leur produit scalaire,
-- affiche la longueur du premier et sa version normalisée.
+Bonus (optionnel, si tu veux aller plus loin) :
+
+5. Demande un nombre préféré et affiche son double.
 
 ## Contraintes
 
-- Un seul fichier, `solution.cpp`.
-- Compile avec `g++ -std=c++17 -Wall solution.cpp -o solution`.
-- Aucune bibliothèque externe, juste `<iostream>` et `<cmath>`.
+- Un seul fichier, `solution.cs`.
+- Lance-le comme tu veux : avec `dotnet run` ou dans Visual Studio.
+- Pas besoin de fonction ni de classe compliquée : tout dans `Main`, c'est parfait pour un jour 1.
 
 ## Pourquoi cet exercice
 
-Les vecteurs 3D sont partout en développement de jeux : positions, directions, vitesses. C'est la brique de base avant de toucher à Unreal.
+Les bases de tout programme : une variable pour garder une info, lire ce que tape l'utilisateur, afficher un résultat. Une fois ça acquis, on passe aux conditions et aux boucles.
